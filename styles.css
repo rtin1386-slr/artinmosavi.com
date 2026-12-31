@@ -816,8 +816,10 @@ body[dir="rtl"] .social-links {
   }
 
   .hero-art {
-    height: 280px;
-  }
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1 / 1;
+}
 
   .hero-bottom {
     left: 7vw;
