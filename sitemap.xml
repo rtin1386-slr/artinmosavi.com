@@ -1,5 +1,12 @@
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://artinmousavi.ir/</loc>
+    <image:image>
+      <image:loc>https://artinmousavi.ir/assets/artin-mousavi-civil-engineer.jpg</image:loc>
+      <image:title>Artin Mousavi | Civil Engineering and Surveying</image:title>
+      <image:caption>Artin Mousavi using a surveying level during civil engineering fieldwork.</image:caption>
+    </image:image>
   </url>
 </urlset>

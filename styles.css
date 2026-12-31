@@ -234,60 +234,34 @@ em {
 .hero-art {
   height: 390px;
   position: relative;
+  margin: 0;
   border: 1px solid #ffffff25;
-  background: linear-gradient(135deg, #242831, #15171d);
-  display: grid;
-  place-items: center;
+  background: #1b1e25;
   overflow: hidden;
 }
 
-.art-grid {
-  position: absolute;
-  inset: 0;
-  background-image:
-    linear-gradient(#ffffff0c 1px, transparent 1px),
-    linear-gradient(90deg, #ffffff0c 1px, transparent 1px);
-  background-size: 35px 35px;
-}
-
-.monogram {
-  font-size: clamp(120px, 20vw, 230px);
-  font-weight: 500;
-  letter-spacing: -25px;
-  color: #e5e0d5;
-  z-index: 1;
-}
-
-.monogram span {
-  color: #c6a875;
-}
-
-.art-orbit {
-  position: absolute;
-  width: 290px;
-  height: 290px;
-  border: 1px solid #c6a87570;
-  border-radius: 50%;
-}
-
-.orbit-one {
-  transform: scaleX(.55) rotate(35deg);
-}
-
-.orbit-two {
-  transform: scaleX(.8) rotate(-35deg);
+.hero-profile-image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 46%;
 }
 
 .art-caption {
   position: absolute;
-  bottom: 15px;
-  left: 17px;
-  right: 17px;
+  bottom: 0;
+  left: 0;
+  right: 0;
   display: flex;
   justify-content: space-between;
-  color: #c6a875;
+  align-items: center;
+  gap: 12px;
+  padding: 30px 17px 15px;
+  color: #f4e6c8;
   font-size: 9px;
   letter-spacing: 1px;
+  background: linear-gradient(transparent, #111318c9);
 }
 
 .hero-bottom {
