@@ -950,14 +950,6 @@ body[dir="rtl"] .social-links {
 
 }
 
-/* HERO IMAGE SPACING — ENGLISH DESKTOP */
-
-@media (min-width: 801px) {
-  body:not([dir="rtl"]) .hero-art {
-    transform: translateY(-30px);
-  }
-}
-
 /* ACCESSIBILITY */
 
 @media (prefers-reduced-motion: reduce) {
