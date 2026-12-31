@@ -232,8 +232,10 @@ em {
 }
 
 .hero-art {
-  height: 390px;
   position: relative;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  height: auto;
   margin: 0;
   border: 1px solid #ffffff25;
   background: #1b1e25;
@@ -244,8 +246,9 @@ em {
   display: block;
   width: 100%;
   height: 100%;
+  aspect-ratio: 1 / 1;
   object-fit: cover;
-  object-position: center 46%;
+  object-position: center;
 }
 
 .art-caption {
