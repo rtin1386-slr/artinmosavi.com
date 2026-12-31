@@ -915,8 +915,10 @@ body[dir="rtl"] .social-links {
   }
 
   .hero-art {
-    height: 240px;
-  }
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1 / 1;
+}
 
   .hero-bottom span:nth-child(2) {
     display: none;
